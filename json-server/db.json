@@ -1,0 +1,23 @@
+{
+  "user": [
+    {
+      "name": "Aayush",
+      "email": "aknayakdss005@gmail.com",
+      "password": "Aayush@123",
+      "id": "nYnwUu8dLOk"
+    },
+    {
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "password": "123",
+      "id": "jOO7xULEbik"
+    },
+    {
+      "name": "Sandeep",
+      "email": "sandeep@gmail.com",
+      "password": "sunny",
+      "id": "oWsFTZpnVFA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.footer{
+    margin-top:10vh ;
+    height: 20vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color:rgba(128, 128, 128, 0.736);
+}
+hr{
+    width: 100vw;
+    background-color:black;
+}
+.footer-links{
+    height: 5vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    ul{
+        width: 50vw;
+        display: flex;
+        justify-content: space-around;
+        list-style-type: none;
+    }
+}
+
+.footerIcons{
+    height: 5vh;
+    width: 100vw;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 5vw;
+}
+
+.copyrights{
+    /* height: 5vh; */
+    width: 100vw;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
